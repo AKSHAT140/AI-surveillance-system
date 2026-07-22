@@ -1,0 +1,37 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# Intelligent Security & Tracking Monitor — Python Dependencies
+# ──────────────────────────────────────────────────────────────────────────────
+# Install inside a virtual environment (see README.md for full setup guide).
+#
+# Quick setup:
+#   python -m venv venv
+#   venv\Scripts\activate          (Windows)
+#   pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ── Computer Vision ───────────────────────────────────────────────────────────
+opencv-python           # Core OpenCV: video capture, drawing, colour ops
+opencv-contrib-python   # LBPHFaceRecognizer (face recognition module)
+
+# ── Object Detection & Tracking ───────────────────────────────────────────────
+ultralytics             # YOLOv8 — object detection & multi-object tracking
+
+# ── License Plate Recognition ─────────────────────────────────────────────────
+fast-alpr               # ALPR pipeline (plate detector + OCR)
+onnxruntime             # ONNX inference backend required by fast-alpr models
+
+# ── Numerical Computing ───────────────────────────────────────────────────────
+numpy                   # Array ops used throughout (distance calcs, frame data)
+
+# ── Excel Processing (excel_extractor.py) ────────────────────────────────────
+pandas                  # DataFrame-based Excel reading / writing
+openpyxl                # pandas engine for .xlsx read support
+xlrd                    # pandas engine for legacy .xls read support
+xlsxwriter              # pandas ExcelWriter engine for formatted .xlsx output
+
+# ──────────────────────────────────────────────────────────────────────────────
+# NOTE: The following are Python STDLIB modules — no pip install required:
+#   tkinter   (GUI framework — ships with Python on Windows)
+#   winsound  (Windows audio alerts — ships with CPython on Windows)
+#   csv, os, json, datetime, time, threading, glob, warnings
+# ──────────────────────────────────────────────────────────────────────────────
